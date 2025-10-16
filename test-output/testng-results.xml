@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="0" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-06T17:05:22 IST" name="Default suite" finished-at="2025-10-06T17:05:23 IST" duration-ms="57">
+    <groups>
+      <group name="smoke">
+        <method signature="Organaization.CreateOrg()[pri:0, instance:cross_browsertest.Organaization@544fa968]" name="CreateOrg" class="cross_browsertest.Organaization"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-10-06T17:05:22 IST" name="Default test" finished-at="2025-10-06T17:05:23 IST" duration-ms="57">
+      <class name="cross_browsertest.Organaization">
+        <test-method is-config="true" signature="connectToDB()[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:22 IST" name="connectToDB" finished-at="2025-10-06T17:05:22 IST" duration-ms="787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- connectToDB -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:22 IST" name="launchBrowser" finished-at="1970-01-01T05:30:00 IST" duration-ms="-1759750522976" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method launchBrowser but has not been marked @Optional or defined
+in C:\Users\samis.SAMI77\AppData\Local\Temp\testng-eclipse--2017286445\testng-customsuite.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method launchBrowser but has not been marked @Optional or defined
+in C:\Users\samis.SAMI77\AppData\Local\Temp\testng-eclipse--2017286445\testng-customsuite.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:264)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
+at org.testng.internal.Parameters.createParameters(Parameters.java:690)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:163)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:313)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:22 IST" name="login" finished-at="2025-10-06T17:05:22 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="CreateOrg()[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:23 IST" name="CreateOrg" finished-at="2025-10-06T17:05:23 IST" duration-ms="0" status="SKIP">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method launchBrowser but has not been marked @Optional or defined
+in C:\Users\samis.SAMI77\AppData\Local\Temp\testng-eclipse--2017286445\testng-customsuite.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method launchBrowser but has not been marked @Optional or defined
+in C:\Users\samis.SAMI77\AppData\Local\Temp\testng-eclipse--2017286445\testng-customsuite.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:264)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:352)
+at org.testng.internal.Parameters.createParameters(Parameters.java:690)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:163)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:313)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateOrg -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:23 IST" name="logout" finished-at="2025-10-06T17:05:23 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:23 IST" name="closeBrowser" finished-at="2025-10-06T17:05:23 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeConnWithBD()[pri:0, instance:cross_browsertest.Organaization@544fa968]" started-at="2025-10-06T17:05:23 IST" name="closeConnWithBD" finished-at="2025-10-06T17:05:23 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeConnWithBD -->
+      </class> <!-- cross_browsertest.Organaization -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
